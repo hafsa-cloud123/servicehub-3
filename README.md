@@ -242,6 +242,6 @@ See [`docs/WEEK3_SUBMISSION.md`](docs/WEEK3_SUBMISSION.md) for the completed fea
 
 ## Author
 
-**[YOUR NAME]**
+Hafsa Mudassar
 AUREX Full-Stack Engineering Intern
-GitHub: [YOUR GITHUB PROFILE LINK]
+GitHub: https://github.com/hafsa-cloud123
