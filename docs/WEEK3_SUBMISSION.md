@@ -1,7 +1,7 @@
 # Week 3 Submission – Authentication, Business Logic and Testing
 
 **Project:** ServiceHub – Local Service Booking Platform
-**Intern:** [YOUR NAME]
+**Intern:** Hafsa Mudassar
 **Goal of the week:** secure the application with login and role-based access, build the main business feature (booking), and test the API.
 
 ## Completed features
