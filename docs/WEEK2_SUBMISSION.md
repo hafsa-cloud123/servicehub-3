@@ -1,7 +1,7 @@
 # Week 2 Submission – Full-Stack Core Development
 
 **Project:** ServiceHub – Local Service Booking Platform
-**Intern:** [YOUR NAME]
+**Intern:** Hafsa Mudassar
 **Goal of the week:** connect React → API → Express → MongoDB with at least one complete end-to-end feature.
 
 ## Completed features
